@@ -4,3 +4,4 @@ Projeto serve para localizar amigos mais próximos, pré cadastrados em uma base
 
 1. [Configuração do projeto](https://github.com/cristianovconte/localizaramigos/wiki/Configura%C3%A7%C3%A3o-do-projeto)
 2. [Documentação API Authentication](https://github.com/cristianovconte/localizaramigos/wiki/Documenta%C3%A7%C3%A3o-API-Authentication)
+3. [Documentação API CloseFriends](https://github.com/cristianovconte/localizaramigos/wiki/Documenta%C3%A7%C3%A3o-API-CloseFriends)
