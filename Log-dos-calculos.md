@@ -1,4 +1,4 @@
-Base de dados para armazenar todos os cálculos realizados pela API CloseFried, como base é utilizado a fórmula matemática de cálculo de proximidade de pontos cartesianos.
+Solução para armazenar todos os cálculos realizados pela API CloseFriend, a cada cálculo efetuado para determinar as distâncias de amigos é gerado um log.
 
 Database: LogDB
 Tabela: CalculoHistoricoLog
