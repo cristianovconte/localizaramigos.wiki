@@ -4,6 +4,8 @@ A API CloseFriends precisa receber a chave de autenticação gerada na API Authe
 * Caminho: http://localhost/api/closefriends/getfriends/{x}/{y}
 * Arquivo configuração: appsettings.json
 * Database: CloseFriendDB
+* Tabela: Friend - Tabela com uma carga de amigos com sua localização armazenada (x,y)
+* Campos: Id (int - Identificador único), Name (varchar - Nome do amigo), X (int - Posição plano cartesiano), Y (int - Posição plano cartesiano)
 
 Tipo: GET
 Authorization: Bearer Token
