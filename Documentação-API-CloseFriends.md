@@ -32,4 +32,4 @@ Response OK:
 Response Exceção:
 
 `{ message = "Ocorreu alguma excessão",
-                    exception = ex.Message }`
+                    exception = "" }`
