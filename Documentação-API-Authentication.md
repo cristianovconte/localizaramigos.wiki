@@ -5,6 +5,10 @@ A API Authentication utiliza como tecnologia JWT (Json Web Tokens) para autentic
 * Arquivo configuração: appsettings.json
 * Chave configuração: TokenConfigurations
 * Database: AuthenticationDB
+* Tabela: Users
+* Campos:
+UserID (string) - Campo com o a descrição de usuário, AccessKey (string) - Campo com a senha do usuário
+
 
 Tipo: POST
 
