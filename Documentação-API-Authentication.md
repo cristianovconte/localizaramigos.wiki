@@ -1,6 +1,7 @@
 A API Authentication utiliza como tecnologia JWT (Json Web Tokens) para autenticação. Está configurado como tempo de expiração do token 2 minutos.
 
 * Nome: AuthenticationController
+* Caminho: http://localhost/api/authentication
 * Arquivo configuração: appsettings.json
 * Chave configuração: TokenConfigurations
 * Database: AuthenticationDB
